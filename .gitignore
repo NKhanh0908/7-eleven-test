@@ -1,0 +1,9 @@
+# Ignore frontend since we only want to push backend & agent configurations
+frontend/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
